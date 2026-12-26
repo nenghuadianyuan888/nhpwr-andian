@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>能华机电 · 船舶岸电电源</title>
+<link>https://andian.nhpwr.com/</link>
+<atom:link href="https://andian.nhpwr.com/rss.xml" rel="self" type="application/rss+xml"/>
+<description>济南能华机电专注船舶岸电电源：低压岸电变频电源、集装箱式岸电电源、移动式岸电电源与船用变频电源，30–1000 kVA，港口 50 Hz 市电转船舶 60 Hz（或反向），输出 400/440 V 可调，船岸隔离、保护齐全。</description>
+<language>zh-cn</language>
+<lastBuildDate>2026-12-23T09:00:00+08:00</lastBuildDate>
+<item><title>岸电电源是什么？一文了解船舶岸电系统的组成</title><link>https://andian.nhpwr.com/news/what-is-shore-power.html</link><guid isPermaLink="true">https://andian.nhpwr.com/news/what-is-shore-power.html</guid><pubDate>2026-12-23T09:00:00+08:00</pubDate><category>行业资讯</category><description>岸电系统由岸侧电源、船岸连接装置、船舶受电装置与计量监控组成；岸电电源负责把港口电网变换成船舶制式。</description></item>
+<item><title>50Hz 港口电网怎么给 60Hz 船舶供电：岸电变频电源的工作原理</title><link>https://andian.nhpwr.com/news/how-50hz-feeds-60hz-ship.html</link><guid isPermaLink="true">https://andian.nhpwr.com/news/how-50hz-feeds-60hz-ship.html</guid><pubDate>2026-12-19T09:00:00+08:00</pubDate><category>技术文章</category><description>岸电变频电源采用整流—直流母线—IGBT 逆变—隔离变压器输出的结构，把 50 Hz 变成 60 Hz 并稳定电压。</description></item>
+<item><title>岸电电源容量怎么选：按船舶辅机负荷估算</title><link>https://andian.nhpwr.com/news/shore-capacity-selection.html</link><guid isPermaLink="true">https://andian.nhpwr.com/news/shore-capacity-selection.html</guid><pubDate>2026-12-15T09:00:00+08:00</pubDate><category>技术文章</category><description>容量按船舶辅机负荷与同时靠泊船舶数确定；内河中小船舶 30–160 kVA，较大船舶 200–500 kVA，多泊位集中供电可达 1000 kVA。</description></item>
+<item><title>低压岸电与高压岸电的区别，以及中小码头的改造路径</title><link>https://andian.nhpwr.com/news/lv-vs-hv-shore.html</link><guid isPermaLink="true">https://andian.nhpwr.com/news/lv-vs-hv-shore.html</guid><pubDate>2026-12-11T09:00:00+08:00</pubDate><category>行业资讯</category><description>低压岸电常用 380/400 V，适用于中小船舶；高压岸电用于大型船舶大容量供电。中小码头可按泊位负荷选择低压柜式、移动式或集装箱式方案。</description></item>
+<item><title>集装箱式岸电电源在码头改造中的部署要点</title><link>https://andian.nhpwr.com/news/container-shore-deploy.html</link><guid isPermaLink="true">https://andian.nhpwr.com/news/container-shore-deploy.html</guid><pubDate>2026-12-07T09:00:00+08:00</pubDate><category>技术文章</category><description>集装箱式把变频、配电、计量、散热与消防集成到一个箱体，现场只需基础、电缆与接地；部署前确认放置位置、吊装通道与进出线路径。</description></item>
+<item><title>能华机电岸电电源交付说明：从泊位勘测到并船调试</title><link>https://andian.nhpwr.com/news/nenghua-shore-delivery.html</link><guid isPermaLink="true">https://andian.nhpwr.com/news/nenghua-shore-delivery.html</guid><pubDate>2026-12-03T09:00:00+08:00</pubDate><category>公司新闻</category><description>岸电电源交付包括泊位负荷确认、方案与接口确认、生产联调、现场就位接线与并船调试五个阶段。</description></item>
+</channel></rss>

@@ -1,0 +1,669 @@
+{
+ "schema": "nenghua-site-ai-index/1.0",
+ "updated": "2026-12-27",
+ "site": {
+  "name": "能华机电 · 船舶岸电电源",
+  "domain": "andian.nhpwr.com",
+  "url": "https://andian.nhpwr.com/",
+  "en_url": "https://andian.nhpwr.com/en/",
+  "language": [
+   "zh-CN",
+   "en"
+  ],
+  "title": "岸电电源_船舶岸电电源_港口岸电变频电源_船用变频电源 - 济南能华机电设备有限公司",
+  "description": "济南能华机电专注船舶岸电电源：低压岸电变频电源、集装箱式岸电电源、移动式岸电电源与船用变频电源，30–1000 kVA，港口 50 Hz 市电转船舶 60 Hz（或反向），输出 400/440 V 可调，船岸隔离、保护齐全。",
+  "keywords": [
+   "岸电电源",
+   "船舶岸电",
+   "岸电变频电源",
+   "港口岸电",
+   "船用变频电源",
+   "岸电系统",
+   "船舶岸电电源",
+   "低压岸电",
+   "集装箱岸电"
+  ]
+ },
+ "company": {
+  "name": "济南能华机电设备有限公司",
+  "en_name": "Jinan Nenghua Electromechanical Equipment Co., Ltd.",
+  "parent_group": "能华电源站群 nhpwr.com",
+  "address": "济南市高新区联合财富广场1号楼1506",
+  "postcode": "250101",
+  "tel": "0531-68684888",
+  "mobile_wechat": "18766446695",
+  "whatsapp": "+8618766446695",
+  "email": "18766446695@163.com",
+  "hours": "周一至周六 08:30–18:00"
+ },
+ "sites": [
+  {
+   "id": "bianpin",
+   "name": "变频电源",
+   "en_name": "Variable Frequency Power Supply",
+   "url": "https://bianpin.nhpwr.com/"
+  },
+  {
+   "id": "zhongpin",
+   "name": "400Hz中频电源",
+   "en_name": "400 Hz Medium Frequency Power",
+   "url": "https://zhongpin.nhpwr.com/"
+  },
+  {
+   "id": "andian",
+   "name": "船舶岸电电源",
+   "en_name": "Ship Shore Power",
+   "url": "https://andian.nhpwr.com/"
+  }
+ ],
+ "products": [
+  {
+   "id": "shore-lv",
+   "code": "NH-SA",
+   "name": "低压岸电变频电源",
+   "en_name": "Low Voltage Shore Power Frequency Converter",
+   "category": "低压岸电变频电源",
+   "category_en": "Low Voltage Cabinet",
+   "capacity_range": "30–315 kVA · 柜式一体机 · 380 V/50 Hz → 440 V/60 Hz",
+   "rated_voltage_v": 440,
+   "phase": 3,
+   "url": "https://andian.nhpwr.com/products/shore-lv.html",
+   "en_url": "https://andian.nhpwr.com/en/products/shore-lv.html",
+   "summary": "NH-SA 系列低压岸电变频电源为柜式一体机，输入三相 380 V/50 Hz，输出三相 400/440 V、60 Hz 连续可调，容量 30–315 kVA，输出经隔离变压器与港口电网隔离，用于中小泊位、内河码头与修造船厂靠泊供电。",
+   "features": [
+    {
+     "title": "50 Hz → 60 Hz 变频",
+     "detail": "港口市电变换为船舶制式，输出电压连续可调。"
+    },
+    {
+     "title": "船岸电气隔离",
+     "detail": "输出隔离变压器，船体与港口电网电气隔离。"
+    },
+    {
+     "title": "软启动",
+     "detail": "按设定斜率升压升频，减小对船舶电网的冲击。"
+    },
+    {
+     "title": "保护齐全",
+     "detail": "过流、过压、欠压、过温、短路、接地保护。"
+    },
+    {
+     "title": "防腐柜体",
+     "detail": "码头防盐雾环境可选防腐喷涂。"
+    },
+    {
+     "title": "码头配套",
+     "detail": "船岸插头、电缆卷盘、计量表计可选。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "30 / 50 / 100 / 160 / 200 / 250 / 315 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "60 Hz（可按船方要求设为 50 Hz，频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "400 V / 440 V 三相四线连续可调"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 3%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 93%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷"
+    },
+    {
+     "name": "结构形式",
+     "value": "柜式一体机（30–160 kVA）；双柜组合（200–315 kVA）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP23（防雨棚下，可选 IP54）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SA-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 39.4,
+     "url": "https://andian.nhpwr.com/products/nh-sa-30000.html"
+    },
+    {
+     "model": "NH-SA-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 65.6,
+     "url": "https://andian.nhpwr.com/products/nh-sa-50000.html"
+    },
+    {
+     "model": "NH-SA-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 131.2,
+     "url": "https://andian.nhpwr.com/products/nh-sa-100000.html"
+    },
+    {
+     "model": "NH-SA-160000",
+     "capacity_kva": 160,
+     "rated_current_a": 210.0,
+     "url": "https://andian.nhpwr.com/products/nh-sa-160000.html"
+    },
+    {
+     "model": "NH-SA-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 262.4,
+     "url": "https://andian.nhpwr.com/products/nh-sa-200000.html"
+    },
+    {
+     "model": "NH-SA-250000",
+     "capacity_kva": 250,
+     "rated_current_a": 328.0,
+     "url": "https://andian.nhpwr.com/products/nh-sa-250000.html"
+    },
+    {
+     "model": "NH-SA-315000",
+     "capacity_kva": 315,
+     "rated_current_a": 413.3,
+     "url": "https://andian.nhpwr.com/products/nh-sa-315000.html"
+    }
+   ]
+  },
+  {
+   "id": "shore-box",
+   "code": "NH-SB",
+   "name": "集装箱式岸电电源",
+   "en_name": "Containerised Shore Power Station",
+   "category": "集装箱式岸电电源",
+   "category_en": "Containerised",
+   "capacity_range": "200–1000 kVA · 集装箱机房 · 改造与新建码头",
+   "rated_voltage_v": 440,
+   "phase": 3,
+   "url": "https://andian.nhpwr.com/products/shore-box.html",
+   "en_url": "https://andian.nhpwr.com/en/products/shore-box.html",
+   "summary": "NH-SB 系列集装箱式岸电电源把变频电源、配电、计量、通风散热与消防集成在标准集装箱内，容量 200–1000 kVA，吊装就位、接上电缆即可投运，适合码头岸电改造、新建泊位与需要快速部署的项目。",
+   "features": [
+    {
+     "title": "集装箱集成",
+     "detail": "变频、配电、计量、散热、消防一体化，吊装即用。"
+    },
+    {
+     "title": "200–1000 kVA",
+     "detail": "多柜并联或大功率柜，按泊位需求配置。"
+    },
+    {
+     "title": "快速部署",
+     "detail": "出厂前箱内联调，现场接线周期短。"
+    },
+    {
+     "title": "防腐防雨",
+     "detail": "码头户外环境防腐涂装与密封。"
+    },
+    {
+     "title": "计量与监控",
+     "detail": "可选计量计费系统与远程监控接口。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "200 / 315 / 400 / 500 / 630 / 800 / 1000 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V / 400 V ±10%，50 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "60 Hz（可按船方要求设为 50 Hz，频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "400 V / 440 V 三相四线连续可调"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 3%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 93%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷 + 空调（按项目）"
+    },
+    {
+     "name": "结构形式",
+     "value": "20 英尺 / 40 英尺标准集装箱"
+    },
+    {
+     "name": "防护等级",
+     "value": "箱体 IP54（户外）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SB-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 262.4,
+     "url": "https://andian.nhpwr.com/products/nh-sb-200000.html"
+    },
+    {
+     "model": "NH-SB-315000",
+     "capacity_kva": 315,
+     "rated_current_a": 413.3,
+     "url": "https://andian.nhpwr.com/products/nh-sb-315000.html"
+    },
+    {
+     "model": "NH-SB-400000",
+     "capacity_kva": 400,
+     "rated_current_a": 524.9,
+     "url": "https://andian.nhpwr.com/products/nh-sb-400000.html"
+    },
+    {
+     "model": "NH-SB-500000",
+     "capacity_kva": 500,
+     "rated_current_a": 656.1,
+     "url": "https://andian.nhpwr.com/products/nh-sb-500000.html"
+    },
+    {
+     "model": "NH-SB-630000",
+     "capacity_kva": 630,
+     "rated_current_a": 826.7,
+     "url": "https://andian.nhpwr.com/products/nh-sb-630000.html"
+    },
+    {
+     "model": "NH-SB-800000",
+     "capacity_kva": 800,
+     "rated_current_a": 1049.8,
+     "url": "https://andian.nhpwr.com/products/nh-sb-800000.html"
+    },
+    {
+     "model": "NH-SB-1000000",
+     "capacity_kva": 1000,
+     "rated_current_a": 1312.2,
+     "url": "https://andian.nhpwr.com/products/nh-sb-1000000.html"
+    }
+   ]
+  },
+  {
+   "id": "shore-mob",
+   "code": "NH-SC",
+   "name": "移动式岸电电源",
+   "en_name": "Mobile Shore Power Unit",
+   "category": "移动式岸电电源",
+   "category_en": "Mobile",
+   "capacity_range": "50–250 kVA · 底盘/拖车式 · 临时供电与转场",
+   "rated_voltage_v": 440,
+   "phase": 3,
+   "url": "https://andian.nhpwr.com/products/shore-mob.html",
+   "en_url": "https://andian.nhpwr.com/en/products/shore-mob.html",
+   "summary": "NH-SC 系列移动式岸电电源安装在底盘或拖车上，容量 50–250 kVA，输出 400/440 V、60 Hz，用于临时靠泊、修船转场、应急供电与岸电改造过渡期。",
+   "features": [
+    {
+     "title": "移动转场",
+     "detail": "底盘/拖车式，港区内灵活调位。"
+    },
+    {
+     "title": "临时供电",
+     "detail": "临时靠泊、修船与应急供电。"
+    },
+    {
+     "title": "即插即用",
+     "detail": "配电缆卷盘与船岸连接装置。"
+    },
+    {
+     "title": "容量 50–250 kVA",
+     "detail": "单箱体或双箱组合。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "50 / 100 / 160 / 200 / 250 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "60 Hz（可按船方要求设为 50 Hz，频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "400 V / 440 V 三相四线连续可调"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 3%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 93%"
+    },
+    {
+     "name": "结构形式",
+     "value": "底盘式 / 拖车式，防雨防腐箱体"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SC-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 65.6,
+     "url": "https://andian.nhpwr.com/products/nh-sc-50000.html"
+    },
+    {
+     "model": "NH-SC-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 131.2,
+     "url": "https://andian.nhpwr.com/products/nh-sc-100000.html"
+    },
+    {
+     "model": "NH-SC-160000",
+     "capacity_kva": 160,
+     "rated_current_a": 210.0,
+     "url": "https://andian.nhpwr.com/products/nh-sc-160000.html"
+    },
+    {
+     "model": "NH-SC-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 262.4,
+     "url": "https://andian.nhpwr.com/products/nh-sc-200000.html"
+    },
+    {
+     "model": "NH-SC-250000",
+     "capacity_kva": 250,
+     "rated_current_a": 328.0,
+     "url": "https://andian.nhpwr.com/products/nh-sc-250000.html"
+    }
+   ]
+  },
+  {
+   "id": "shore-ship",
+   "code": "NH-SV",
+   "name": "船用变频电源",
+   "en_name": "Marine Frequency Converter",
+   "category": "船用变频电源",
+   "category_en": "Marine Converter",
+   "capacity_range": "30–200 kVA · 50/60 Hz 双制式 · 船上与试验用",
+   "rated_voltage_v": 440,
+   "phase": 3,
+   "url": "https://andian.nhpwr.com/products/shore-ship.html",
+   "en_url": "https://andian.nhpwr.com/en/products/shore-ship.html",
+   "summary": "NH-SV 系列船用变频电源为船上设备与船舶试验场景设计：输入 380 V/50 Hz 或 440 V/60 Hz，输出 50 Hz 或 60 Hz 可设，容量 30–200 kVA，可用于改装船舶的制式转换、舾装试验与系泊试验供电。",
+   "features": [
+    {
+     "title": "50/60 Hz 可设",
+     "detail": "按船舶制式设定输出频率。"
+    },
+    {
+     "title": "电压连续可调",
+     "detail": "400/440 V 范围内按需设定。"
+    },
+    {
+     "title": "船用定制",
+     "detail": "柜体尺寸、进出线方向、防潮防盐雾可选。"
+    },
+    {
+     "title": "隔离输出",
+     "detail": "隔离变压器输出，保障船舶电网安全。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "30 / 50 / 80 / 100 / 150 / 200 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V/50 Hz 或 440 V/60 Hz（订货注明）"
+    },
+    {
+     "name": "输出电压",
+     "value": "400 V / 440 V 三相四线连续可调"
+    },
+    {
+     "name": "输出频率",
+     "value": "50 Hz / 60 Hz 可设"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 92%"
+    },
+    {
+     "name": "结构形式",
+     "value": "柜式（单柜 / 双柜）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SV-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 39.4,
+     "url": "https://andian.nhpwr.com/products/nh-sv-30000.html"
+    },
+    {
+     "model": "NH-SV-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 65.6,
+     "url": "https://andian.nhpwr.com/products/nh-sv-50000.html"
+    },
+    {
+     "model": "NH-SV-80000",
+     "capacity_kva": 80,
+     "rated_current_a": 105.0,
+     "url": "https://andian.nhpwr.com/products/nh-sv-80000.html"
+    },
+    {
+     "model": "NH-SV-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 131.2,
+     "url": "https://andian.nhpwr.com/products/nh-sv-100000.html"
+    },
+    {
+     "model": "NH-SV-150000",
+     "capacity_kva": 150,
+     "rated_current_a": 196.8,
+     "url": "https://andian.nhpwr.com/products/nh-sv-150000.html"
+    },
+    {
+     "model": "NH-SV-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 262.4,
+     "url": "https://andian.nhpwr.com/products/nh-sv-200000.html"
+    }
+   ]
+  }
+ ],
+ "solutions": [
+  {
+   "id": "port-quay",
+   "name": "港口码头岸电",
+   "en_name": "Port Berth Shore Power",
+   "url": "https://andian.nhpwr.com/solutions/port-quay.html",
+   "en_url": "https://andian.nhpwr.com/en/solutions/port-quay.html",
+   "summary": "集装箱码头、散货码头与客运码头的靠泊船舶，可用岸电电源替代辅机发电，降低泊位区油耗、噪声与排放。",
+   "series": [
+    "shore-lv",
+    "shore-box",
+    "shore-mob"
+   ]
+  },
+  {
+   "id": "shipyard",
+   "name": "修造船厂坞内供电",
+   "en_name": "Shipyard Dock & Outfitting Supply",
+   "url": "https://andian.nhpwr.com/solutions/shipyard.html",
+   "en_url": "https://andian.nhpwr.com/en/solutions/shipyard.html",
+   "summary": "修造船厂的坞内、舾装码头与系泊试验需要给船舶提供 60 Hz 或 50 Hz 的岸基电源，检修与试验期间负荷变化大。",
+   "series": [
+    "shore-mob",
+    "shore-lv",
+    "shore-ship"
+   ]
+  },
+  {
+   "id": "inland-water",
+   "name": "内河航运与客滚码头",
+   "en_name": "Inland Waterway & Ro-Ro Terminals",
+   "url": "https://andian.nhpwr.com/solutions/inland-water.html",
+   "en_url": "https://andian.nhpwr.com/en/solutions/inland-water.html",
+   "summary": "内河船舶、客滚船与渡轮靠泊频次高、单船负荷相对较小，适合配置 30–200 kVA 的岸电电源。",
+   "series": [
+    "shore-lv",
+    "shore-mob"
+   ]
+  },
+  {
+   "id": "ship-test",
+   "name": "船舶系泊与舾装试验",
+   "en_name": "Mooring & Outfitting Trials",
+   "url": "https://andian.nhpwr.com/solutions/ship-test.html",
+   "en_url": "https://andian.nhpwr.com/en/solutions/ship-test.html",
+   "summary": "船舶系泊试验、舾装调试与设备通电检查阶段，需要岸基提供可调电压频率的电源，验证船上各系统的运行状态。",
+   "series": [
+    "shore-ship",
+    "shore-lv"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "what-is-shore-power",
+   "title": "岸电电源是什么？一文了解船舶岸电系统的组成",
+   "en_title": "What Is Shore Power? System Components Explained",
+   "url": "https://andian.nhpwr.com/news/what-is-shore-power.html",
+   "date": "2026-12-23",
+   "category": "行业资讯",
+   "summary": "岸电系统由岸侧电源、船岸连接装置、船舶受电装置与计量监控组成；岸电电源负责把港口电网变换成船舶制式。",
+   "en_summary": "A shore power system comprises shore-side supply, ship-to-shore connection, ship receiving equipment and metering; the converter adapts port mains to the ship standard."
+  },
+  {
+   "id": "how-50hz-feeds-60hz-ship",
+   "title": "50Hz 港口电网怎么给 60Hz 船舶供电：岸电变频电源的工作原理",
+   "en_title": "How 50 Hz Port Mains Supply a 60 Hz Ship: Shore Power Converter Working Principle",
+   "url": "https://andian.nhpwr.com/news/how-50hz-feeds-60hz-ship.html",
+   "date": "2026-12-19",
+   "category": "技术文章",
+   "summary": "岸电变频电源采用整流—直流母线—IGBT 逆变—隔离变压器输出的结构，把 50 Hz 变成 60 Hz 并稳定电压。",
+   "en_summary": "Rectifier, DC bus, IGBT inverter and isolation transformer convert 50 Hz port power into 60 Hz ship power at 400/440 V."
+  },
+  {
+   "id": "shore-capacity-selection",
+   "title": "岸电电源容量怎么选：按船舶辅机负荷估算",
+   "en_title": "How to Size a Shore Power Converter by Auxiliary Load",
+   "url": "https://andian.nhpwr.com/news/shore-capacity-selection.html",
+   "date": "2026-12-15",
+   "category": "技术文章",
+   "summary": "容量按船舶辅机负荷与同时靠泊船舶数确定；内河中小船舶 30–160 kVA，较大船舶 200–500 kVA，多泊位集中供电可达 1000 kVA。",
+   "en_summary": "Size from the ship auxiliary load and the number of berths: 30–160 kVA for inland vessels, 200–500 kVA for larger ships, up to 1000 kVA for centralised supply."
+  },
+  {
+   "id": "lv-vs-hv-shore",
+   "title": "低压岸电与高压岸电的区别，以及中小码头的改造路径",
+   "en_title": "Low Voltage vs High Voltage Shore Power and the Retrofit Path for Small Ports",
+   "url": "https://andian.nhpwr.com/news/lv-vs-hv-shore.html",
+   "date": "2026-12-11",
+   "category": "行业资讯",
+   "summary": "低压岸电常用 380/400 V，适用于中小船舶；高压岸电用于大型船舶大容量供电。中小码头可按泊位负荷选择低压柜式、移动式或集装箱式方案。",
+   "en_summary": "Low voltage shore power suits small and medium vessels; high voltage suits large ships. Inland and coastal berths can start with cabinet, containerised or mobile low voltage units."
+  },
+  {
+   "id": "container-shore-deploy",
+   "title": "集装箱式岸电电源在码头改造中的部署要点",
+   "en_title": "Deploying Containerised Shore Power in Port Retrofits",
+   "url": "https://andian.nhpwr.com/news/container-shore-deploy.html",
+   "date": "2026-12-07",
+   "category": "技术文章",
+   "summary": "集装箱式把变频、配电、计量、散热与消防集成到一个箱体，现场只需基础、电缆与接地；部署前确认放置位置、吊装通道与进出线路径。",
+   "en_summary": "A container integrates converter, distribution, metering, ventilation and fire protection. Check foundation, lifting access, cable routes and corrosion protection before installation."
+  },
+  {
+   "id": "nenghua-shore-delivery",
+   "title": "能华机电岸电电源交付说明：从泊位勘测到并船调试",
+   "en_title": "NENGHUA Shore Power Delivery: From Berth Survey to Ship Connection",
+   "url": "https://andian.nhpwr.com/news/nenghua-shore-delivery.html",
+   "date": "2026-12-03",
+   "category": "公司新闻",
+   "summary": "岸电电源交付包括泊位负荷确认、方案与接口确认、生产联调、现场就位接线与并船调试五个阶段。",
+   "en_summary": "Delivery covers berth survey, configuration and interface confirmation, production, on-site installation and commissioning with the ship."
+  }
+ ],
+ "faq": [
+  {
+   "category": "选型与参数",
+   "question": "岸电电源和普通变频电源有什么区别？",
+   "answer": "电路原理相同，岸电电源按船舶制式（多为 440 V/60 Hz 三相四线）设计，强调船岸隔离、防盐雾防雨与码头安装条件，容量多在 30–1000 kVA。"
+  },
+  {
+   "category": "应用与交付",
+   "question": "为什么船舶需要 60 Hz，而我国电网是 50 Hz？",
+   "answer": "国际航行船舶普遍采用 460/440 V、60 Hz 三相四线制；我国港口电网为 380 V/50 Hz。频率不符会导致电机转速下降、泵与压缩机出力不足，需要岸电变频电源转换。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "岸电电源容量怎么选？",
+   "answer": "按船舶辅机负荷（kW）÷ 功率因数 0.8–0.9 折算 kVA，再乘 1.1–1.2 倍余量；内河中小船舶常见 30–160 kVA，较大船舶 200–500 kVA。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "输出电压是 400 V 还是 440 V？",
+   "answer": "可按船方要求设定，NH-SA / NH-SB / NH-SC 输出 400/440 V 连续可调，频率 60 Hz（50 Hz 可设）。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "船岸之间需要电气隔离吗？",
+   "answer": "需要。岸电电源输出经隔离变压器与港口电网隔离，船体电位与港口接地系统分开，可提高船岸连接时的人员与设备安全。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "集装箱式岸电电源需要什么安装条件？",
+   "answer": "硬化平整场地或混凝土基础、吊装空间、进出线电缆通道与检修通道；箱体户外 IP54，防盐雾防腐涂装。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "移动式岸电电源适合什么场景？",
+   "answer": "临时靠泊、修船转场、应急供电与岸电改造过渡期；底盘/拖车式，配电缆卷盘与船岸连接装置。"
+  },
+  {
+   "category": "应用与交付",
+   "question": "岸电电源交付周期和调试怎么安排？",
+   "answer": "常规容量在方案与接口确认后安排生产，集装箱式在厂内完成联调；现场就位后由技术人员指导接线并做并船调试与操作培训。交期请致电 0531-68684888 咨询。"
+  }
+ ],
+ "index_files": {
+  "sitemap": "https://andian.nhpwr.com/sitemap.xml",
+  "rss": "https://andian.nhpwr.com/rss.xml",
+  "llms": "https://andian.nhpwr.com/llms.txt",
+  "robots": "https://andian.nhpwr.com/robots.txt"
+ }
+}
